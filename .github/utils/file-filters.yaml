@@ -1,0 +1,8 @@
+go:
+  - 'services/go/**'
+node:
+  - 'services/node/**'
+python:
+  - 'services/python/**'
+react:
+  - 'services/react/client-react/**'
